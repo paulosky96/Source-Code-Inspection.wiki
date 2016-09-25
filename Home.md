@@ -27,7 +27,7 @@ Atores	Cliente
 Sumário	Uma quantia de dinheiro é inserida na máquina. 
 Complexidade	Médio
 Regras de Negócio	N/D
-Pré-condições	O cliente ira receber uma mensagem para pagar.
+Pré-condições	N/D
 Pós-condição	O valor inserido é adicionado ao saldo total disponível.
 Pontos de Inclusão	N/D
 Pontos de Extensão	N/D
