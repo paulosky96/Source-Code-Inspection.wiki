@@ -28,7 +28,7 @@ Sumário	Uma quantia de dinheiro é inserida na máquina.
 Complexidade	Médio
 Regras de Negócio	N/D
 Pré-condições	Cliente receber mensagem de efetuação de pagamento
-Pós-condição	O valor inserido é adicionado ao saldo total disponível.
+Pós-condição	A maquina soma ao total o valor inserido pelo Cliente.
 Pontos de Inclusão	N/D
 Pontos de Extensão	N/D
 
