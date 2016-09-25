@@ -1,6 +1,6 @@
 TICKET MACHINE - INSPEÇÃO
 PROF. CALEBE DE PAULA BIANCHINI
-DATA DE ENTREGA: ---
+
 
 1	Engenharia de Requisitos
 
